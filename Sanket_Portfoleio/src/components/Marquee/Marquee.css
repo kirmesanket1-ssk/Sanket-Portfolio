@@ -1,0 +1,38 @@
+/* marquee */
+.marquee {
+  position: relative;
+  border-block: 1px solid var(--border);
+  background: color-mix(in srgb, var(--bg-2) 70%, transparent);
+  overflow: hidden;
+  padding: 16px 0;
+}
+.track {
+  display: flex;
+  gap: 44px;
+  width: max-content;
+  animation: scroll 32s linear infinite;
+}
+.track span {
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 0.95rem;
+  white-space: nowrap;
+}
+.track span::before {
+  content: "◆";
+  color: var(--accent);
+  margin-right: 44px;
+  font-size: 0.6rem;
+  vertical-align: middle;
+}
+@keyframes scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .track {
+    animation: none;
+  }
+}

@@ -1,0 +1,42 @@
+/* Timeline */
+.timeline {
+  position: relative;
+  border-left: 2px solid var(--border);
+  margin-left: 8px;
+  padding-left: 30px;
+}
+.tl-item {
+  position: relative;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 26px;
+}
+.tl-item::before {
+  content: "";
+  position: absolute;
+  left: -40px;
+  top: 32px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--grad);
+  box-shadow: 0 0 0 5px var(--bg-2), 0 0 0 6px var(--border);
+}
+.tl-head {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+.tl-head h4 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+.at {
+  margin: 2px 0 0;
+  color: var(--accent);
+  font-weight: 500;
+  font-size: 0.95rem;
+}

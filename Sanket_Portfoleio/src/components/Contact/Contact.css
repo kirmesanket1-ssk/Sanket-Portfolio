@@ -1,0 +1,51 @@
+/* Contact */
+.contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 22px 0 0;
+}
+.contact-list li {
+  display: flex;
+  gap: 14px;
+  padding: 12px 0;
+  margin: 0;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+}
+.contact-list span {
+  width: 84px;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+.contact-list a:hover {
+  color: var(--accent);
+}
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+.form input,
+.form textarea {
+  background: color-mix(in srgb, var(--bg) 70%, transparent);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px 14px;
+  font: inherit;
+}
+.form input:focus,
+.form textarea:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+.form .btn {
+  justify-content: center;
+}

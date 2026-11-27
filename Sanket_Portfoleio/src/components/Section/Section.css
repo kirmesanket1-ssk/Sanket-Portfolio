@@ -1,0 +1,29 @@
+/* ---------- Sections ---------- */
+.section {
+  padding: 96px 0;
+}
+.section:nth-of-type(even) {
+  background: var(--bg-2);
+}
+.section-head {
+  margin-bottom: 42px;
+}
+.label {
+  display: inline-block;
+  color: var(--accent);
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.section-head h3 {
+  margin: 0;
+  font-size: clamp(1.7rem, 3.4vw, 2.4rem);
+  letter-spacing: -0.02em;
+}
+
+@media (max-width: 900px) {
+  .section {
+    padding: 72px 0;
+  }
+}

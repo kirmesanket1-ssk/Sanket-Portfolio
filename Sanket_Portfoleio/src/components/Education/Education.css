@@ -1,0 +1,46 @@
+/* Education */
+.edu {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-bottom: 16px;
+  margin-bottom: 16px;
+  border-bottom: 1px dashed var(--border);
+}
+.edu:last-child {
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+.edu span:not(.pill) {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+.cert {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.cert li {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  color: var(--text);
+  padding: 12px 0;
+  border-bottom: 1px dashed var(--border);
+}
+.cert li:last-child {
+  border: 0;
+}
+.check {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--grad);
+  color: var(--on-accent);
+  font-size: 0.8rem;
+  font-weight: 700;
+}

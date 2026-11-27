@@ -1,0 +1,54 @@
+/* Projects */
+.project {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+.project::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 4px;
+  background: var(--grad);
+}
+.project-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+.num {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: color-mix(in srgb, var(--accent) 55%, transparent);
+}
+.ext {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  color: var(--accent);
+  transition: all 0.2s;
+}
+.ext:hover {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+.project .small {
+  margin: 0 0 4px;
+}
+.project .chips {
+  margin-top: auto;
+  padding-top: 10px;
+}
+.btn.sm {
+  align-self: flex-start;
+  margin-top: 16px;
+  padding: 9px 16px;
+  font-size: 0.85rem;
+  border-color: color-mix(in srgb, var(--accent) 50%, transparent);
+  color: var(--accent);
+}

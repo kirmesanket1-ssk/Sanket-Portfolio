@@ -1,0 +1,215 @@
+/* ---------- Hero ---------- */
+.hero {
+  position: relative;
+  padding: 150px 0 0;
+  overflow: hidden;
+}
+.orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.45;
+  pointer-events: none;
+}
+.orb-a {
+  width: 460px;
+  height: 460px;
+  background: var(--accent-2);
+  top: -120px;
+  right: -80px;
+}
+.orb-b {
+  width: 380px;
+  height: 380px;
+  background: var(--accent);
+  bottom: 40px;
+  left: -140px;
+  opacity: 0.28;
+}
+.hero-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 56px;
+  align-items: center;
+  padding-bottom: 70px;
+}
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #34d399;
+  box-shadow: 0 0 0 4px rgba(52, 211, 153, 0.2);
+  display: inline-block;
+}
+.dot.blue {
+  background: var(--accent);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 22%, transparent);
+}
+h1 {
+  font-size: clamp(2.5rem, 6vw, 4.3rem);
+  line-height: 1.06;
+  letter-spacing: -0.03em;
+  margin: 20px 0 8px;
+}
+.role {
+  font-size: clamp(1.25rem, 2.8vw, 1.8rem);
+  font-weight: 600;
+  margin: 0 0 18px;
+  min-height: 1.5em;
+  color: var(--text);
+}
+.caret {
+  display: inline-block;
+  width: 2px;
+  height: 1.1em;
+  background: var(--accent);
+  margin-left: 4px;
+  vertical-align: text-bottom;
+  animation: blink 1s steps(1) infinite;
+}
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+.lead {
+  color: var(--muted);
+  font-size: 1.08rem;
+  max-width: 540px;
+  margin: 0;
+}
+.cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 28px 0 24px;
+}
+
+.socials {
+  display: flex;
+  gap: 10px;
+}
+.socials a {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--muted);
+  transition: all 0.2s;
+}
+.socials a:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+  transform: translateY(-3px);
+}
+
+/* photo */
+.photo-wrap {
+  position: relative;
+  width: min(400px, 100%);
+  margin-inline: auto;
+}
+.photo-glow {
+  position: absolute;
+  inset: -18px;
+  background: var(--grad);
+  filter: blur(46px);
+  opacity: 0.45;
+  border-radius: 40px;
+}
+.photo-frame {
+  position: relative;
+  padding: 4px;
+  border-radius: 34px;
+  background: var(--grad);
+  box-shadow: var(--shadow);
+}
+.photo-frame img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 50% 18%;
+  border-radius: 30px;
+}
+.float {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 15px;
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--bg-2) 80%, transparent);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(12px);
+  box-shadow: var(--shadow);
+  font-size: 0.85rem;
+  font-weight: 600;
+  animation: bob 5s ease-in-out infinite;
+}
+.float strong {
+  color: var(--accent);
+}
+.f1 {
+  top: 10%;
+  left: -34px;
+}
+.f2 {
+  top: 46%;
+  right: -30px;
+  animation-delay: 1.2s;
+}
+.f3 {
+  bottom: 7%;
+  left: -22px;
+  animation-delay: 2.2s;
+}
+@keyframes bob {
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .float,
+  .caret {
+    animation: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero {
+    padding-top: 120px;
+  }
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+  .photo-wrap {
+    order: -1;
+    width: min(300px, 80%);
+  }
+  .f1 {
+    left: -16px;
+  }
+  .f2 {
+    right: -14px;
+  }
+  .f3 {
+    left: -10px;
+  }
+}
